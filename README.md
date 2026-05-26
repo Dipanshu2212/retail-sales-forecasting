@@ -30,7 +30,7 @@ transactions to clean, analyse, forecast, and visualise retail sales.
 6. **Prophet forecast** predicts £1.1M+ monthly revenue into Q1 2012
 
 ## Project Structure
-retail-sales-forecasting/
+'''retail-sales-forecasting/
 ├── data/
 │   ├── monthly_summary.csv
 │   └── forecast.csv
@@ -48,7 +48,7 @@ retail-sales-forecasting/
 ├── dashboard/
 │   └── retail_dashboard.pbix
 └── images/
-└── dashboard_screenshot.png
+└── dashboard_screenshot.png'''
 
 ## Data Source
 Online Retail II Dataset — UCI Machine Learning Repository  
