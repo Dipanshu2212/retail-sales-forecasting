@@ -55,6 +55,10 @@ transactions to clean, analyse, forecast, and visualise retail sales.
 Online Retail II Dataset — UCI Machine Learning Repository  
 541,910 transactions from a UK-based online retailer (2010–2011)
 
+> Note: `retail_clean.csv` is excluded from this repo due to file size. 
+> The full cleaning script in `notebooks/retail_analysis.ipynb` 
+> regenerates it from the original dataset.
+
 ## Limitations
 - 13 months of data limits forecast accuracy
 - Dataset ends December 9th 2011 (incomplete final month)
