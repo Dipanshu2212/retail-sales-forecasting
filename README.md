@@ -30,25 +30,26 @@ transactions to clean, analyse, forecast, and visualise retail sales.
 6. **Prophet forecast** predicts £1.1M+ monthly revenue into Q1 2012
 
 ## Project Structure
-'''retail-sales-forecasting/
-├── data/
-│   ├── monthly_summary.csv
-│   └── forecast.csv
-├── sql/
-│   ├── 01_monthly_revenue.sql
-│   ├── 02_top_products.sql
-│   ├── 03_revenue_by_country.sql
-│   ├── 04_avg_order_value.sql
-│   ├── 05_repeat_customers.sql
-│   ├── 06_mom_revenue_change.sql
-│   ├── 07_cumulative_revenue.sql
-│   └── 08_data_quality_audit.sql
-├── notebooks/
-│   └── retail_analysis.ipynb
-├── dashboard/
-│   └── retail_dashboard.pbix
-└── images/
-└── dashboard_screenshot.png'''
+
+    retail-sales-forecasting/
+    ├── data/
+    │   ├── monthly_summary.csv
+    │   └── forecast.csv
+    ├── sql/
+    │   ├── 01_monthly_revenue.sql
+    │   ├── 02_top_products.sql
+    │   ├── 03_revenue_by_country.sql
+    │   ├── 04_avg_order_value.sql
+    │   ├── 05_repeat_customers.sql
+    │   ├── 06_mom_revenue_change.sql
+    │   ├── 07_cumulative_revenue.sql
+    │   └── 08_data_quality_audit.sql
+    ├── notebooks/
+    │   └── retail_analysis.ipynb
+    ├── dashboard/
+    │   └── retail_dashboard.pbix
+    └── images/
+        └── dashboard_screenshot.png
 
 ## Data Source
 Online Retail II Dataset — UCI Machine Learning Repository  
